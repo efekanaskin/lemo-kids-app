@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">LEMO</string>
+    <string name="level_format">Level %d</string>
+    <string name="points_to_level_up">%d points to level up!</string>
+    <string name="points_to_level_up_full">10 points to level up!</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="failed_to_update_profile">Failed to update profile</string>
+    <string name="failed_to_update_points">Failed to update points</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="sign_out_confirmation">Are you sure you want to sign out?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="tries_remaining">Tries remaining: %d</string>
+    <string name="time_past">%d past %d</string>
+    <string name="time_to">%d to %d</string>
+    <string name="time_half_past">half past %d</string>
+    <string name="time_oclock">%d o\'clock</string>
+    <string name="time_quarter_past">quarter past %d</string>
+    <string name="time_quarter_to">quarter to %d</string>
+    <string name="game_icon_description">Game icon</string>
+    <string name="hour_hand_description">Hour hand of the clock</string>
+    <string name="minute_hand_description">Minute hand of the clock</string>
+    <string name="clock_face_description">Analog clock face</string>
+</resources>

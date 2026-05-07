@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="game_card_width">160dp</dimen>
+    <dimen name="game_card_height">200dp</dimen>
+    <dimen name="game_card_margin">8dp</dimen>
+    <dimen name="game_card_elevation">4dp</dimen>
+    <dimen name="game_card_corner_radius">8dp</dimen>
+    
+    <!-- Memory Game dimensions -->
+    <dimen name="number_button_size">72dp</dimen>
+    <dimen name="answer_slot_size">32dp</dimen>
+    <dimen name="number_pad_max_width">320dp</dimen>
+</resources> 
